@@ -16,7 +16,7 @@ h2{font-weight:800;font-stretch:112%;font-size:clamp(1.9rem,3.8vw,3rem);letter-s
 h3{font-weight:800;font-stretch:108%;font-size:1.22rem}
 p{margin:0}
 .w{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px,env(safe-area-inset-left,0px))}
-.band{padding-block:clamp(56px,8vw,112px)}
+.band{padding-block:clamp(48px,6vw,88px)}
 .lede{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--muted);max-width:58ch}
 .kick{font-weight:600;color:var(--ember);font-size:1.02rem;margin-bottom:12px}
 .head{display:grid;gap:16px;margin-bottom:clamp(32px,4vw,56px);max-width:780px}
@@ -227,9 +227,9 @@ nav.main a.btn{margin-left:8px}
 .plan{background:var(--deep);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;gap:14px;position:relative}
 .plan.lead{background:linear-gradient(170deg,#3B2711,#1E1712 45%,#121A24);border:1.5px solid var(--copper);box-shadow:0 30px 70px -30px rgba(245,184,61,.55)}
 .plan .pill{position:absolute;top:-14px;left:28px;background:var(--ember);color:#1B1203;font-weight:800;font-size:.85rem;padding:5px 14px;border-radius:999px}
-.plan .amt{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .35em;font-family:var(--display);font-weight:900;font-stretch:118%;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.plan .amt{display:grid;gap:8px;font-family:var(--display);font-weight:900;font-stretch:118%;font-size:clamp(2.2rem,3.2vw,3rem);line-height:1}
 .plan.lead .amt{color:var(--glow)}
-.plan .amt small{font-family:var(--body);font-size:1rem;font-weight:600;color:var(--muted)}
+.plan .amt small{display:block;line-height:1.2;font-family:var(--body);font-size:1rem;font-weight:600;color:var(--muted)}
 .plan .note{color:var(--muted)}
 .plan ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:16px}
 .plan li{display:flex;gap:10px;align-items:baseline}
@@ -242,6 +242,7 @@ nav.main a.btn{margin-left:8px}
 .tiers .tb{height:14px;border-radius:999px;background:var(--steel);overflow:hidden}
 .tiers .tb i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--sky),var(--copper))}
 .tiers .fee{font-family:var(--display);font-weight:800;font-stretch:112%;font-size:1.2rem;color:var(--glow);text-align:right;white-space:nowrap}
+.tiers .hd span:last-child{text-align:right}
 .tiers .hd{background:none;border:0;padding:0 18px;color:var(--muted);font-weight:700;font-size:.92rem}
 @media(max-width:640px){.tiers li{grid-template-columns:minmax(0,1fr) auto}.tiers .tb{grid-column:1/-1;grid-row:2}.tiers .hd .bh{display:none}}
 .incl{color:var(--muted);margin-top:18px;max-width:80ch}
